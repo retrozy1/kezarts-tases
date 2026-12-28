@@ -14,7 +14,7 @@ window.addEventListener("load",function(){
     var canTriggerOnSpeedrun=false;
     var adTimerStarted=false;
     var adDateOld=null;
-    Game.TEXT_MORE_GAMES="+GAMES";
+    Game.TEXT_MORE_GAMES="TAS SHEETS";
     var checkAdTrigger=function(canTrigger){return;
         if(!adTimerStarted){
             adDateOld=Date.now();

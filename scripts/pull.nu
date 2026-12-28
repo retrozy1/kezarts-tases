@@ -5,6 +5,12 @@ export def save-known [game_path: string] {
   let raw_url = $html | query web -q "iframe" -a "src" | get 0
   mut index_html = http get $raw_url
   $index_html = $index_html | str replace "\n(function (a, b, c) {" "\n(function (a, b, c) {return;"
+  $index_html = $index_html | str replace 'window._runGame=false' 'window._runGame=true'
+  let start_index = ($index_html | str index-of '=true;') + 6
+  let end_index = ($index_html | str index-of '</script>') - 1
+  let start = $index_html | str substring ..$start_index
+  let end = $index_html | str substring $end_index..
+  $index_html = $start + "\n" + $end
   $index_html | save -f index.html
 
   mkdir Package
