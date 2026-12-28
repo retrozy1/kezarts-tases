@@ -44,7 +44,7 @@ def upgrade-ext [path: string, current: string, destination: string] {
 }
 
 def get-file [game_path: string, path: string] {
-  http get ($'($game_path)/Package/($path)' | url encode)
+  http get ($'($game_path)/($path)' | url encode)
 }
 
 def print-failed-to-fetch [] {

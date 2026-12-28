@@ -1,6 +1,6 @@
 <script lang="ts">
   const Engine = (window as any).Engine;
-  const Game = (window as any).Game;
+  const Game = (window as any).Game ?? (window as any).gam;
   setTimeout(() => Game.LevelSelection?.unllev?.(), 1000);
   
   interface Input {

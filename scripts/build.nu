@@ -33,6 +33,10 @@ let games: list<Game> = [
     [Jump x]
     [Throw s]
   ]]
+  [spaceburst [
+    ...$basic_movement
+    { name: Burst, key: c }
+  ]]
 ]
 
 for {$name, $inputs} in $games {

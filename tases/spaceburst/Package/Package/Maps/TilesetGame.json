@@ -1,0 +1,2683 @@
+{
+  "columns": 128,
+  "image": "../Graphics/000.png",
+  "imageheight": 1024,
+  "imagewidth": 1024,
+  "margin": 0,
+  "name": "TilesetGame",
+  "spacing": 0,
+  "tilecount": 16384,
+  "tiledversion": "2021.03.23",
+  "tileheight": 8,
+  "tiles": [
+    {
+      "id": 1,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "mir",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "mov",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.pla"
+    },
+    {
+      "id": 2,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "mir",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "mov",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.pla"
+    },
+    {
+      "id": 3,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "mir",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "mov",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.pla"
+    },
+    {
+      "id": 4,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "mir",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "mov",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.pla"
+    },
+    {
+      "id": 5,
+      "properties": [
+        {
+          "name": "horare",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "horsta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "horste",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "verare",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "versta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "verste",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.goa"
+    },
+    {
+      "id": 6,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 1
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 7,
+      "properties": [
+        {
+          "name": "stebeg",
+          "type": "int",
+          "value": 45
+        },
+        {
+          "name": "stedes",
+          "type": "int",
+          "value": 45
+        },
+        {
+          "name": "steori",
+          "type": "int",
+          "value": 45
+        },
+        {
+          "name": "veldes",
+          "type": "float",
+          "value": 0.8
+        },
+        {
+          "name": "velori",
+          "type": "float",
+          "value": 0.8
+        },
+        {
+          "name": "xdis",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "ydis",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.DefaultAutoPlatform"
+    },
+    {
+      "id": 8,
+      "properties": [
+        {
+          "name": "horfli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "vel",
+          "type": "float",
+          "value": 0.6
+        },
+        {
+          "name": "verfli",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.pat"
+    },
+    {
+      "id": 9,
+      "properties": [
+        {
+          "name": "horfli",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "vel",
+          "type": "float",
+          "value": 0.6
+        },
+        {
+          "name": "verfli",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.pat"
+    },
+    {
+      "id": 10,
+      "properties": [
+        {
+          "name": "rot",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.spi"
+    },
+    {
+      "id": 11,
+      "properties": [
+        {
+          "name": "rot",
+          "type": "int",
+          "value": 1
+        }
+      ],
+      "type": "gam.spi"
+    },
+    {
+      "id": 12,
+      "properties": [
+        {
+          "name": "rot",
+          "type": "int",
+          "value": 2
+        }
+      ],
+      "type": "gam.spi"
+    },
+    {
+      "id": 13,
+      "properties": [
+        {
+          "name": "rot",
+          "type": "int",
+          "value": 3
+        }
+      ],
+      "type": "gam.spi"
+    },
+    {
+      "id": 14,
+      "type": "gam.hop"
+    },
+    {
+      "id": 16,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 1
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 17,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 2
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 18,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 3
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 19,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 4
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 20,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 5
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 21,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 6
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 22,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 7
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 23,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 8
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 24,
+      "properties": [
+        {
+          "name": "ind",
+          "type": "int",
+          "value": 9
+        }
+      ],
+      "type": "gam.pic"
+    },
+    {
+      "id": 25,
+      "type": "gam.fla"
+    },
+    {
+      "id": 26,
+      "type": "gam.roc"
+    },
+    {
+      "id": 27,
+      "type": "gam.tutlef"
+    },
+    {
+      "id": 28,
+      "type": "gam.tutwal"
+    },
+    {
+      "id": 29,
+      "type": "gam.tutjum"
+    },
+    {
+      "id": 30,
+      "type": "gam.tutres"
+    },
+    {
+      "id": 31,
+      "type": "gam.tutbru"
+    },
+    {
+      "id": 32,
+      "type": "gam.tutbrj"
+    },
+    {
+      "id": 34,
+      "properties": [
+        {
+          "name": "lef",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.che"
+    },
+    {
+      "id": 35,
+      "properties": [
+        {
+          "name": "lef",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.che"
+    },
+    {
+      "id": 36,
+      "properties": [
+        {
+          "name": "cfg_bul_cla",
+          "type": "string",
+          "value": "gam.bul"
+        },
+        {
+          "name": "cfg_bul_max",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "cfg_bul_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_vel_hor",
+          "type": "float",
+          "value": 2
+        },
+        {
+          "name": "sho_phy_vel_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_ver",
+          "type": "float",
+          "value": -4
+        },
+        {
+          "name": "sho_ste_beg",
+          "type": "int",
+          "value": 30
+        },
+        {
+          "name": "sho_ste_wai",
+          "type": "int",
+          "value": 120
+        },
+        {
+          "name": "til_fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.can"
+    },
+    {
+      "id": 37,
+      "properties": [
+        {
+          "name": "cfg_bul_cla",
+          "type": "string",
+          "value": "gam.bul"
+        },
+        {
+          "name": "cfg_bul_max",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "cfg_bul_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_vel_hor",
+          "type": "float",
+          "value": 2
+        },
+        {
+          "name": "sho_phy_vel_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_ver",
+          "type": "float",
+          "value": -4
+        },
+        {
+          "name": "sho_ste_beg",
+          "type": "int",
+          "value": 30
+        },
+        {
+          "name": "sho_ste_wai",
+          "type": "int",
+          "value": 120
+        },
+        {
+          "name": "til_fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.can"
+    },
+    {
+      "id": 38,
+      "properties": [
+        {
+          "name": "cfg_bul_cla",
+          "type": "string",
+          "value": "gam.bul"
+        },
+        {
+          "name": "cfg_bul_max",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "cfg_bul_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_vel_hor",
+          "type": "float",
+          "value": 2
+        },
+        {
+          "name": "sho_phy_vel_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_ver",
+          "type": "float",
+          "value": -4
+        },
+        {
+          "name": "sho_ste_beg",
+          "type": "int",
+          "value": 30
+        },
+        {
+          "name": "sho_ste_wai",
+          "type": "int",
+          "value": 120
+        },
+        {
+          "name": "til_fli",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.can"
+    },
+    {
+      "id": 39,
+      "properties": [
+        {
+          "name": "cfg_bul_cla",
+          "type": "string",
+          "value": "gam.bul"
+        },
+        {
+          "name": "cfg_bul_max",
+          "type": "int",
+          "value": 5
+        },
+        {
+          "name": "cfg_bul_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_vel_hor",
+          "type": "float",
+          "value": 2
+        },
+        {
+          "name": "sho_phy_vel_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_ver",
+          "type": "float",
+          "value": -4
+        },
+        {
+          "name": "sho_ste_beg",
+          "type": "int",
+          "value": 30
+        },
+        {
+          "name": "sho_ste_wai",
+          "type": "int",
+          "value": 120
+        },
+        {
+          "name": "til_fli",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.can"
+    },
+    {
+      "id": 40,
+      "properties": [
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "jum_wai_beg",
+          "type": "int",
+          "value": 60
+        },
+        {
+          "name": "jum_wai_rep",
+          "type": "int",
+          "value": 180
+        },
+        {
+          "name": "phy_acc_ver",
+          "type": "float",
+          "value": 0.07
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "phy_vel_ver",
+          "type": "float",
+          "value": 3
+        },
+        {
+          "name": "til_fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.fro"
+    },
+    {
+      "id": 41,
+      "properties": [
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 1.2
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.mol"
+    },
+    {
+      "id": 42,
+      "properties": [
+        {
+          "name": "mir",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "typ",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.mol"
+    },
+    {
+      "id": 44,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "horare",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "horsta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "horste",
+          "type": "int",
+          "value": 360
+        },
+        {
+          "name": "verare",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "versta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "verste",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.fly"
+    },
+    {
+      "id": 45,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "horare",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "horsta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "horste",
+          "type": "int",
+          "value": 360
+        },
+        {
+          "name": "verare",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "versta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "verste",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.fly"
+    },
+    {
+      "id": 46,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "horare",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "horsta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "horste",
+          "type": "int",
+          "value": 360
+        },
+        {
+          "name": "verare",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "versta",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "verste",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.fly"
+    },
+    {
+      "id": 48,
+      "properties": [
+        {
+          "name": "cfg_bul_cla",
+          "type": "string",
+          "value": "gam.tribul"
+        },
+        {
+          "name": "cfg_bul_max",
+          "type": "int",
+          "value": 6
+        },
+        {
+          "name": "cfg_bul_typ",
+          "type": "int",
+          "value": 1
+        },
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 1
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 0.8
+        },
+        {
+          "name": "sho_phy_acc_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_vel_hor",
+          "type": "float",
+          "value": 2
+        },
+        {
+          "name": "sho_phy_vel_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_ver",
+          "type": "float",
+          "value": -2.5
+        },
+        {
+          "name": "sho_ste_beg",
+          "type": "int",
+          "value": 30
+        },
+        {
+          "name": "sho_ste_wai",
+          "type": "int",
+          "value": 120
+        },
+        {
+          "name": "til_fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.can"
+    },
+    {
+      "id": 49,
+      "properties": [
+        {
+          "name": "cfg_bul_cla",
+          "type": "string",
+          "value": "gam.tribul"
+        },
+        {
+          "name": "cfg_bul_max",
+          "type": "int",
+          "value": 6
+        },
+        {
+          "name": "cfg_bul_typ",
+          "type": "int",
+          "value": 1
+        },
+        {
+          "name": "cfg_typ",
+          "type": "int",
+          "value": 1
+        },
+        {
+          "name": "phy_vel_hor",
+          "type": "float",
+          "value": 0.8
+        },
+        {
+          "name": "sho_phy_acc_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_acc_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_phy_vel_hor",
+          "type": "float",
+          "value": 2
+        },
+        {
+          "name": "sho_phy_vel_ver",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_hor",
+          "type": "float",
+          "value": 0
+        },
+        {
+          "name": "sho_pos_ver",
+          "type": "float",
+          "value": -2.5
+        },
+        {
+          "name": "sho_ste_beg",
+          "type": "int",
+          "value": 30
+        },
+        {
+          "name": "sho_ste_wai",
+          "type": "int",
+          "value": 120
+        },
+        {
+          "name": "til_fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "til_mir",
+          "type": "bool",
+          "value": true
+        }
+      ],
+      "type": "gam.can"
+    },
+    {
+      "id": 81,
+      "properties": [
+        {
+          "name": "typ",
+          "type": "int",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "fol",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "mir",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "mov",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "name": "pow",
+          "type": "float",
+          "value": 2.2
+        },
+        {
+          "name": "typ",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.can"
+    },
+    {
+      "id": 128,
+      "type": "Terrain"
+    },
+    {
+      "id": 129,
+      "type": "Terrain"
+    },
+    {
+      "id": 130,
+      "type": "Terrain"
+    },
+    {
+      "id": 131,
+      "type": "Terrain"
+    },
+    {
+      "id": 132,
+      "type": "Terrain"
+    },
+    {
+      "id": 133,
+      "type": "Terrain"
+    },
+    {
+      "id": 134,
+      "type": "Terrain"
+    },
+    {
+      "id": 135,
+      "type": "Terrain"
+    },
+    {
+      "id": 136,
+      "properties": [
+        {
+          "name": "index",
+          "type": "int",
+          "value": 0
+        },
+        {
+          "name": "touch offset",
+          "type": "int",
+          "value": 0
+        }
+      ],
+      "type": "gam.Tutorial"
+    },
+    {
+      "id": 137,
+      "type": "Terrain"
+    },
+    {
+      "id": 138,
+      "type": "Terrain"
+    },
+    {
+      "id": 139,
+      "type": "Terrain"
+    },
+    {
+      "id": 140,
+      "type": "Terrain"
+    },
+    {
+      "id": 141,
+      "type": "Terrain"
+    },
+    {
+      "id": 142,
+      "type": "Terrain"
+    },
+    {
+      "id": 143,
+      "type": "Terrain"
+    },
+    {
+      "id": 144,
+      "type": "Terrain"
+    },
+    {
+      "id": 145,
+      "type": "OneWay"
+    },
+    {
+      "id": 146,
+      "type": "OneWay"
+    },
+    {
+      "id": 147,
+      "type": "OneWay"
+    },
+    {
+      "id": 148,
+      "type": "Terrain"
+    },
+    {
+      "id": 149,
+      "type": "Terrain"
+    },
+    {
+      "id": 150,
+      "type": "Terrain"
+    },
+    {
+      "id": 151,
+      "type": "Terrain"
+    },
+    {
+      "id": 152,
+      "type": "Terrain"
+    },
+    {
+      "id": 153,
+      "type": "Terrain"
+    },
+    {
+      "id": 154,
+      "type": "Terrain"
+    },
+    {
+      "id": 155,
+      "type": "Terrain"
+    },
+    {
+      "id": 157,
+      "type": "Terrain"
+    },
+    {
+      "id": 158,
+      "type": "Terrain"
+    },
+    {
+      "id": 159,
+      "type": "Terrain"
+    },
+    {
+      "id": 160,
+      "type": "Terrain"
+    },
+    {
+      "id": 161,
+      "type": "Terrain"
+    },
+    {
+      "id": 162,
+      "type": "Terrain"
+    },
+    {
+      "id": 163,
+      "type": "Terrain"
+    },
+    {
+      "id": 164,
+      "type": "Terrain"
+    },
+    {
+      "id": 165,
+      "type": "OneWay"
+    },
+    {
+      "id": 166,
+      "type": "OneWay"
+    },
+    {
+      "id": 167,
+      "type": "OneWay"
+    },
+    {
+      "id": 168,
+      "type": "Terrain"
+    },
+    {
+      "id": 169,
+      "type": "Terrain"
+    },
+    {
+      "id": 170,
+      "type": "Terrain"
+    },
+    {
+      "id": 171,
+      "type": "Terrain"
+    },
+    {
+      "id": 172,
+      "type": "Terrain"
+    },
+    {
+      "id": 173,
+      "type": "Terrain"
+    },
+    {
+      "id": 174,
+      "type": "Terrain"
+    },
+    {
+      "id": 175,
+      "type": "Terrain"
+    },
+    {
+      "id": 177,
+      "type": "Terrain"
+    },
+    {
+      "id": 178,
+      "type": "Terrain"
+    },
+    {
+      "id": 179,
+      "type": "Terrain"
+    },
+    {
+      "id": 180,
+      "type": "Terrain"
+    },
+    {
+      "id": 181,
+      "type": "Terrain"
+    },
+    {
+      "id": 182,
+      "type": "Terrain"
+    },
+    {
+      "id": 183,
+      "type": "Terrain"
+    },
+    {
+      "id": 184,
+      "type": "Terrain"
+    },
+    {
+      "id": 185,
+      "type": "OneWay"
+    },
+    {
+      "id": 186,
+      "type": "OneWay"
+    },
+    {
+      "id": 187,
+      "type": "OneWay"
+    },
+    {
+      "id": 188,
+      "type": "Terrain"
+    },
+    {
+      "id": 189,
+      "type": "Terrain"
+    },
+    {
+      "id": 190,
+      "type": "Terrain"
+    },
+    {
+      "id": 191,
+      "type": "Terrain"
+    },
+    {
+      "id": 192,
+      "type": "Terrain"
+    },
+    {
+      "id": 193,
+      "type": "Terrain"
+    },
+    {
+      "id": 194,
+      "type": "Terrain"
+    },
+    {
+      "id": 195,
+      "type": "Terrain"
+    },
+    {
+      "id": 197,
+      "type": "Terrain"
+    },
+    {
+      "id": 198,
+      "type": "Terrain"
+    },
+    {
+      "id": 199,
+      "type": "Terrain"
+    },
+    {
+      "id": 200,
+      "type": "Terrain"
+    },
+    {
+      "id": 201,
+      "type": "Terrain"
+    },
+    {
+      "id": 202,
+      "type": "Terrain"
+    },
+    {
+      "id": 203,
+      "type": "Terrain"
+    },
+    {
+      "id": 204,
+      "type": "Terrain"
+    },
+    {
+      "id": 205,
+      "type": "OneWay"
+    },
+    {
+      "id": 206,
+      "type": "OneWay"
+    },
+    {
+      "id": 207,
+      "type": "OneWay"
+    },
+    {
+      "id": 208,
+      "type": "Terrain"
+    },
+    {
+      "id": 209,
+      "type": "Terrain"
+    },
+    {
+      "id": 210,
+      "type": "Terrain"
+    },
+    {
+      "id": 211,
+      "type": "Terrain"
+    },
+    {
+      "id": 212,
+      "type": "Terrain"
+    },
+    {
+      "id": 213,
+      "type": "Terrain"
+    },
+    {
+      "id": 214,
+      "type": "Terrain"
+    },
+    {
+      "id": 215,
+      "type": "Terrain"
+    },
+    {
+      "id": 217,
+      "type": "Terrain"
+    },
+    {
+      "id": 218,
+      "type": "Terrain"
+    },
+    {
+      "id": 219,
+      "type": "Terrain"
+    },
+    {
+      "id": 220,
+      "type": "Terrain"
+    },
+    {
+      "id": 221,
+      "type": "Terrain"
+    },
+    {
+      "id": 222,
+      "type": "Terrain"
+    },
+    {
+      "id": 223,
+      "type": "Terrain"
+    },
+    {
+      "id": 224,
+      "type": "Terrain"
+    },
+    {
+      "id": 225,
+      "type": "OneWay"
+    },
+    {
+      "id": 226,
+      "type": "OneWay"
+    },
+    {
+      "id": 227,
+      "type": "OneWay"
+    },
+    {
+      "id": 228,
+      "type": "Terrain"
+    },
+    {
+      "id": 229,
+      "type": "Terrain"
+    },
+    {
+      "id": 230,
+      "type": "Terrain"
+    },
+    {
+      "id": 231,
+      "type": "Terrain"
+    },
+    {
+      "id": 232,
+      "type": "Terrain"
+    },
+    {
+      "id": 233,
+      "type": "Terrain"
+    },
+    {
+      "id": 234,
+      "type": "Terrain"
+    },
+    {
+      "id": 235,
+      "type": "Terrain"
+    },
+    {
+      "id": 237,
+      "type": "Terrain"
+    },
+    {
+      "id": 238,
+      "type": "Terrain"
+    },
+    {
+      "id": 239,
+      "type": "Terrain"
+    },
+    {
+      "id": 240,
+      "type": "Terrain"
+    },
+    {
+      "id": 241,
+      "type": "Terrain"
+    },
+    {
+      "id": 242,
+      "type": "Terrain"
+    },
+    {
+      "id": 243,
+      "type": "Terrain"
+    },
+    {
+      "id": 244,
+      "type": "Terrain"
+    },
+    {
+      "id": 245,
+      "type": "OneWay"
+    },
+    {
+      "id": 246,
+      "type": "OneWay"
+    },
+    {
+      "id": 247,
+      "type": "OneWay"
+    },
+    {
+      "id": 256,
+      "type": "Terrain"
+    },
+    {
+      "id": 257,
+      "type": "Terrain"
+    },
+    {
+      "id": 258,
+      "type": "Terrain"
+    },
+    {
+      "id": 259,
+      "type": "Terrain"
+    },
+    {
+      "id": 260,
+      "type": "Terrain"
+    },
+    {
+      "id": 261,
+      "type": "Terrain"
+    },
+    {
+      "id": 262,
+      "type": "Terrain"
+    },
+    {
+      "id": 263,
+      "type": "Terrain"
+    },
+    {
+      "id": 264,
+      "type": "Terrain"
+    },
+    {
+      "id": 265,
+      "type": "Terrain"
+    },
+    {
+      "id": 266,
+      "type": "Terrain"
+    },
+    {
+      "id": 267,
+      "type": "Terrain"
+    },
+    {
+      "id": 268,
+      "type": "Terrain"
+    },
+    {
+      "id": 269,
+      "type": "Terrain"
+    },
+    {
+      "id": 270,
+      "type": "Terrain"
+    },
+    {
+      "id": 271,
+      "type": "Terrain"
+    },
+    {
+      "id": 272,
+      "type": "Terrain"
+    },
+    {
+      "id": 273,
+      "type": "OneWay"
+    },
+    {
+      "id": 274,
+      "type": "OneWay"
+    },
+    {
+      "id": 275,
+      "type": "OneWay"
+    },
+    {
+      "id": 276,
+      "type": "Terrain"
+    },
+    {
+      "id": 277,
+      "type": "Terrain"
+    },
+    {
+      "id": 278,
+      "type": "Terrain"
+    },
+    {
+      "id": 279,
+      "type": "Terrain"
+    },
+    {
+      "id": 280,
+      "type": "Terrain"
+    },
+    {
+      "id": 281,
+      "type": "Terrain"
+    },
+    {
+      "id": 282,
+      "type": "Terrain"
+    },
+    {
+      "id": 283,
+      "type": "Terrain"
+    },
+    {
+      "id": 284,
+      "type": "Terrain"
+    },
+    {
+      "id": 285,
+      "type": "Terrain"
+    },
+    {
+      "id": 286,
+      "type": "Terrain"
+    },
+    {
+      "id": 287,
+      "type": "Terrain"
+    },
+    {
+      "id": 288,
+      "type": "Terrain"
+    },
+    {
+      "id": 289,
+      "type": "Terrain"
+    },
+    {
+      "id": 290,
+      "type": "Terrain"
+    },
+    {
+      "id": 291,
+      "type": "Terrain"
+    },
+    {
+      "id": 292,
+      "type": "Terrain"
+    },
+    {
+      "id": 293,
+      "type": "OneWay"
+    },
+    {
+      "id": 294,
+      "type": "OneWay"
+    },
+    {
+      "id": 295,
+      "type": "OneWay"
+    },
+    {
+      "id": 296,
+      "type": "Terrain"
+    },
+    {
+      "id": 297,
+      "type": "Terrain"
+    },
+    {
+      "id": 298,
+      "type": "Terrain"
+    },
+    {
+      "id": 299,
+      "type": "Terrain"
+    },
+    {
+      "id": 300,
+      "type": "Terrain"
+    },
+    {
+      "id": 301,
+      "type": "Terrain"
+    },
+    {
+      "id": 302,
+      "type": "Terrain"
+    },
+    {
+      "id": 303,
+      "type": "Terrain"
+    },
+    {
+      "id": 304,
+      "type": "Terrain"
+    },
+    {
+      "id": 305,
+      "type": "Terrain"
+    },
+    {
+      "id": 306,
+      "type": "Terrain"
+    },
+    {
+      "id": 307,
+      "type": "Terrain"
+    },
+    {
+      "id": 308,
+      "type": "Terrain"
+    },
+    {
+      "id": 309,
+      "type": "Terrain"
+    },
+    {
+      "id": 310,
+      "type": "Terrain"
+    },
+    {
+      "id": 311,
+      "type": "Terrain"
+    },
+    {
+      "id": 312,
+      "type": "Terrain"
+    },
+    {
+      "id": 313,
+      "type": "OneWay"
+    },
+    {
+      "id": 314,
+      "type": "OneWay"
+    },
+    {
+      "id": 315,
+      "type": "OneWay"
+    },
+    {
+      "id": 316,
+      "type": "Terrain"
+    },
+    {
+      "id": 317,
+      "type": "Terrain"
+    },
+    {
+      "id": 318,
+      "type": "Terrain"
+    },
+    {
+      "id": 319,
+      "type": "Terrain"
+    },
+    {
+      "id": 320,
+      "type": "Terrain"
+    },
+    {
+      "id": 321,
+      "type": "Terrain"
+    },
+    {
+      "id": 322,
+      "type": "Terrain"
+    },
+    {
+      "id": 323,
+      "type": "Terrain"
+    },
+    {
+      "id": 324,
+      "type": "Terrain"
+    },
+    {
+      "id": 325,
+      "type": "Terrain"
+    },
+    {
+      "id": 326,
+      "type": "Terrain"
+    },
+    {
+      "id": 327,
+      "type": "Terrain"
+    },
+    {
+      "id": 328,
+      "type": "Terrain"
+    },
+    {
+      "id": 329,
+      "type": "Terrain"
+    },
+    {
+      "id": 330,
+      "type": "Terrain"
+    },
+    {
+      "id": 331,
+      "type": "Terrain"
+    },
+    {
+      "id": 332,
+      "type": "Terrain"
+    },
+    {
+      "id": 333,
+      "type": "OneWay"
+    },
+    {
+      "id": 334,
+      "type": "OneWay"
+    },
+    {
+      "id": 335,
+      "type": "OneWay"
+    },
+    {
+      "id": 336,
+      "type": "Terrain"
+    },
+    {
+      "id": 337,
+      "type": "Terrain"
+    },
+    {
+      "id": 338,
+      "type": "Terrain"
+    },
+    {
+      "id": 339,
+      "type": "Terrain"
+    },
+    {
+      "id": 340,
+      "type": "Terrain"
+    },
+    {
+      "id": 341,
+      "type": "Terrain"
+    },
+    {
+      "id": 342,
+      "type": "Terrain"
+    },
+    {
+      "id": 343,
+      "type": "Terrain"
+    },
+    {
+      "id": 344,
+      "type": "Terrain"
+    },
+    {
+      "id": 345,
+      "type": "Terrain"
+    },
+    {
+      "id": 346,
+      "type": "Terrain"
+    },
+    {
+      "id": 347,
+      "type": "Terrain"
+    },
+    {
+      "id": 348,
+      "type": "Terrain"
+    },
+    {
+      "id": 349,
+      "type": "Terrain"
+    },
+    {
+      "id": 350,
+      "type": "Terrain"
+    },
+    {
+      "id": 351,
+      "type": "Terrain"
+    },
+    {
+      "id": 352,
+      "type": "Terrain"
+    },
+    {
+      "id": 353,
+      "type": "OneWay"
+    },
+    {
+      "id": 354,
+      "type": "OneWay"
+    },
+    {
+      "id": 355,
+      "type": "OneWay"
+    },
+    {
+      "id": 356,
+      "type": "Terrain"
+    },
+    {
+      "id": 357,
+      "type": "Terrain"
+    },
+    {
+      "id": 358,
+      "type": "Terrain"
+    },
+    {
+      "id": 359,
+      "type": "Terrain"
+    },
+    {
+      "id": 360,
+      "type": "Terrain"
+    },
+    {
+      "id": 361,
+      "type": "Terrain"
+    },
+    {
+      "id": 362,
+      "type": "Terrain"
+    },
+    {
+      "id": 363,
+      "type": "Terrain"
+    },
+    {
+      "id": 364,
+      "type": "Terrain"
+    },
+    {
+      "id": 365,
+      "type": "Terrain"
+    },
+    {
+      "id": 366,
+      "type": "Terrain"
+    },
+    {
+      "id": 367,
+      "type": "Terrain"
+    },
+    {
+      "id": 368,
+      "type": "Terrain"
+    },
+    {
+      "id": 369,
+      "type": "Terrain"
+    },
+    {
+      "id": 370,
+      "type": "Terrain"
+    },
+    {
+      "id": 371,
+      "type": "Terrain"
+    },
+    {
+      "id": 372,
+      "type": "Terrain"
+    },
+    {
+      "id": 373,
+      "type": "OneWay"
+    },
+    {
+      "id": 374,
+      "type": "OneWay"
+    },
+    {
+      "id": 375,
+      "type": "OneWay"
+    },
+    {
+      "id": 384,
+      "type": "Terrain"
+    },
+    {
+      "id": 385,
+      "type": "Terrain"
+    },
+    {
+      "id": 386,
+      "type": "Terrain"
+    },
+    {
+      "id": 387,
+      "type": "Terrain"
+    },
+    {
+      "id": 388,
+      "type": "Terrain"
+    },
+    {
+      "id": 389,
+      "type": "Terrain"
+    },
+    {
+      "id": 390,
+      "type": "Terrain"
+    },
+    {
+      "id": 391,
+      "type": "Terrain"
+    },
+    {
+      "id": 392,
+      "type": "Terrain"
+    },
+    {
+      "id": 393,
+      "type": "Terrain"
+    },
+    {
+      "id": 394,
+      "type": "Terrain"
+    },
+    {
+      "id": 395,
+      "type": "Terrain"
+    },
+    {
+      "id": 396,
+      "type": "Terrain"
+    },
+    {
+      "id": 397,
+      "type": "Terrain"
+    },
+    {
+      "id": 398,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "mov",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.pla"
+    },
+    {
+      "id": 399,
+      "properties": [
+        {
+          "name": "fli",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "name": "mov",
+          "type": "bool",
+          "value": false
+        }
+      ],
+      "type": "gam.pla"
+    },
+    {
+      "id": 401,
+      "type": "OneWay"
+    },
+    {
+      "id": 402,
+      "type": "OneWay"
+    },
+    {
+      "id": 403,
+      "type": "OneWay"
+    },
+    {
+      "id": 404,
+      "type": "Terrain"
+    },
+    {
+      "id": 405,
+      "type": "Terrain"
+    },
+    {
+      "id": 406,
+      "type": "Terrain"
+    },
+    {
+      "id": 407,
+      "type": "Terrain"
+    },
+    {
+      "id": 408,
+      "type": "Terrain"
+    },
+    {
+      "id": 409,
+      "type": "Terrain"
+    },
+    {
+      "id": 410,
+      "type": "Terrain"
+    },
+    {
+      "id": 411,
+      "type": "Terrain"
+    },
+    {
+      "id": 412,
+      "type": "Terrain"
+    },
+    {
+      "id": 413,
+      "type": "Terrain"
+    },
+    {
+      "id": 414,
+      "type": "Terrain"
+    },
+    {
+      "id": 415,
+      "type": "Terrain"
+    },
+    {
+      "id": 416,
+      "type": "Terrain"
+    },
+    {
+      "id": 417,
+      "type": "Terrain"
+    },
+    {
+      "id": 421,
+      "type": "OneWay"
+    },
+    {
+      "id": 422,
+      "type": "OneWay"
+    },
+    {
+      "id": 423,
+      "type": "OneWay"
+    },
+    {
+      "id": 424,
+      "type": "Terrain"
+    },
+    {
+      "id": 425,
+      "type": "Terrain"
+    },
+    {
+      "id": 426,
+      "type": "Terrain"
+    },
+    {
+      "id": 427,
+      "type": "Terrain"
+    },
+    {
+      "id": 428,
+      "type": "Terrain"
+    },
+    {
+      "id": 429,
+      "type": "Terrain"
+    },
+    {
+      "id": 430,
+      "type": "Terrain"
+    },
+    {
+      "id": 431,
+      "type": "Terrain"
+    },
+    {
+      "id": 432,
+      "type": "Terrain"
+    },
+    {
+      "id": 433,
+      "type": "Terrain"
+    },
+    {
+      "id": 434,
+      "type": "Terrain"
+    },
+    {
+      "id": 435,
+      "type": "Terrain"
+    },
+    {
+      "id": 436,
+      "type": "Terrain"
+    },
+    {
+      "id": 437,
+      "type": "Terrain"
+    },
+    {
+      "id": 441,
+      "type": "OneWay"
+    },
+    {
+      "id": 442,
+      "type": "OneWay"
+    },
+    {
+      "id": 443,
+      "type": "OneWay"
+    },
+    {
+      "id": 444,
+      "type": "Terrain"
+    },
+    {
+      "id": 445,
+      "type": "Terrain"
+    },
+    {
+      "id": 446,
+      "type": "Terrain"
+    },
+    {
+      "id": 447,
+      "type": "Terrain"
+    },
+    {
+      "id": 448,
+      "type": "Terrain"
+    },
+    {
+      "id": 449,
+      "type": "Terrain"
+    },
+    {
+      "id": 450,
+      "type": "Terrain"
+    },
+    {
+      "id": 451,
+      "type": "Terrain"
+    },
+    {
+      "id": 452,
+      "type": "Terrain"
+    },
+    {
+      "id": 453,
+      "type": "Terrain"
+    },
+    {
+      "id": 454,
+      "type": "Terrain"
+    },
+    {
+      "id": 455,
+      "type": "Terrain"
+    },
+    {
+      "id": 456,
+      "type": "Terrain"
+    },
+    {
+      "id": 457,
+      "type": "Terrain"
+    },
+    {
+      "id": 461,
+      "type": "OneWay"
+    },
+    {
+      "id": 462,
+      "type": "OneWay"
+    },
+    {
+      "id": 463,
+      "type": "OneWay"
+    },
+    {
+      "id": 464,
+      "type": "Terrain"
+    },
+    {
+      "id": 465,
+      "type": "Terrain"
+    },
+    {
+      "id": 466,
+      "type": "Terrain"
+    },
+    {
+      "id": 467,
+      "type": "Terrain"
+    },
+    {
+      "id": 468,
+      "type": "Terrain"
+    },
+    {
+      "id": 469,
+      "type": "Terrain"
+    },
+    {
+      "id": 470,
+      "type": "Terrain"
+    },
+    {
+      "id": 471,
+      "type": "Terrain"
+    },
+    {
+      "id": 472,
+      "type": "Terrain"
+    },
+    {
+      "id": 473,
+      "type": "Terrain"
+    },
+    {
+      "id": 474,
+      "type": "Terrain"
+    },
+    {
+      "id": 475,
+      "type": "Terrain"
+    },
+    {
+      "id": 476,
+      "type": "Terrain"
+    },
+    {
+      "id": 477,
+      "type": "Terrain"
+    },
+    {
+      "id": 481,
+      "type": "OneWay"
+    },
+    {
+      "id": 482,
+      "type": "OneWay"
+    },
+    {
+      "id": 483,
+      "type": "OneWay"
+    },
+    {
+      "id": 484,
+      "type": "Terrain"
+    },
+    {
+      "id": 485,
+      "type": "Terrain"
+    },
+    {
+      "id": 486,
+      "type": "Terrain"
+    },
+    {
+      "id": 487,
+      "type": "Terrain"
+    },
+    {
+      "id": 488,
+      "type": "Terrain"
+    },
+    {
+      "id": 489,
+      "type": "Terrain"
+    },
+    {
+      "id": 490,
+      "type": "Terrain"
+    },
+    {
+      "id": 491,
+      "type": "Terrain"
+    },
+    {
+      "id": 492,
+      "type": "Terrain"
+    },
+    {
+      "id": 493,
+      "type": "Terrain"
+    },
+    {
+      "id": 494,
+      "type": "Terrain"
+    },
+    {
+      "id": 495,
+      "type": "Terrain"
+    },
+    {
+      "id": 496,
+      "type": "Terrain"
+    },
+    {
+      "id": 497,
+      "type": "Terrain"
+    },
+    {
+      "id": 501,
+      "type": "OneWay"
+    },
+    {
+      "id": 502,
+      "type": "OneWay"
+    },
+    {
+      "id": 503,
+      "type": "OneWay"
+    },
+    {
+      "id": 529,
+      "type": "OneWay"
+    },
+    {
+      "id": 530,
+      "type": "OneWay"
+    },
+    {
+      "id": 531,
+      "type": "OneWay"
+    },
+    {
+      "id": 549,
+      "type": "OneWay"
+    },
+    {
+      "id": 550,
+      "type": "OneWay"
+    },
+    {
+      "id": 551,
+      "type": "OneWay"
+    },
+    {
+      "id": 569,
+      "type": "OneWay"
+    },
+    {
+      "id": 570,
+      "type": "OneWay"
+    },
+    {
+      "id": 571,
+      "type": "OneWay"
+    },
+    {
+      "id": 589,
+      "type": "OneWay"
+    },
+    {
+      "id": 590,
+      "type": "OneWay"
+    },
+    {
+      "id": 591,
+      "type": "OneWay"
+    },
+    {
+      "id": 609,
+      "type": "OneWay"
+    },
+    {
+      "id": 610,
+      "type": "OneWay"
+    },
+    {
+      "id": 611,
+      "type": "OneWay"
+    },
+    {
+      "id": 629,
+      "type": "OneWay"
+    },
+    {
+      "id": 630,
+      "type": "OneWay"
+    },
+    {
+      "id": 631,
+      "type": "OneWay"
+    },
+    {
+      "id": 657,
+      "type": "OneWay"
+    },
+    {
+      "id": 658,
+      "type": "OneWay"
+    },
+    {
+      "id": 677,
+      "type": "OneWay"
+    },
+    {
+      "id": 678,
+      "type": "OneWay"
+    },
+    {
+      "id": 697,
+      "type": "OneWay"
+    },
+    {
+      "id": 698,
+      "type": "OneWay"
+    },
+    {
+      "id": 717,
+      "type": "OneWay"
+    },
+    {
+      "id": 718,
+      "type": "OneWay"
+    },
+    {
+      "id": 737,
+      "type": "OneWay"
+    },
+    {
+      "id": 738,
+      "type": "OneWay"
+    },
+    {
+      "id": 757,
+      "type": "OneWay"
+    },
+    {
+      "id": 758,
+      "type": "OneWay"
+    }
+  ],
+  "tilewidth": 8,
+  "transparentcolor": "#805080",
+  "type": "tileset",
+  "version": 1.5
+}

@@ -6148,7 +6148,7 @@ var root_3 = from_html(`
 function TAS($$anchor, $$props) {
   push($$props, true);
   const Engine = window.Engine;
-  const Game = window.Game;
+  const Game = window.Game ?? window.gam;
   setTimeout(() => Game.LevelSelection?.unllev?.(), 1000);
   const inputSchema = window.inputs;
   const defaultInput = () => Array.from({ length: inputSchema.length }, () => false);
