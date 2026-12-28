@@ -27,6 +27,7 @@ let games: list<Game> = [
     ...$basic_movement
     { name: Down, key: s }
   ]]
+  [fireblobwinter $basic_movement]
 ]
 
 for {$name, $inputs} in $games {

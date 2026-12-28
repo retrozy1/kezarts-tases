@@ -37,20 +37,40 @@ def upgrade-ext [path: string, current: string, destination: string] {
   $path
 }
 
+def get-file [game_path: string, path: string] {
+  http get ($'($game_path)/Package/($path)' | url encode)
+}
+
+def print-failed-to-fetch [] {
+  print -e $'(ansi red)Failed to fetch(ansi reset)'
+}
+
+def fetch-special [game_path: string, path: string, current_ext: string, fallback_ext: string] {
+  try {
+    get-file $game_path $path
+  } catch {
+    try {
+      get-file (upgrade-ext $path $current_ext $fallback_ext) $path | save -f $path
+    } catch {
+      print-failed-to-fetch
+    }
+  }
+}
+
 export def save-dynamics [game_path: string, paths: list<string>] {
   for path in $paths {
-    mut path = $path
-    $path = upgrade-ext $path 'omw' 'ogg'
-    $path = upgrade-ext $path 'wom' 'wav'
-    # $path = $path | str replace 'wom' 'wav'
-    if ($path | str ends-with bgm.ogg) { continue }
-    if ($path | str ends-with 'png') {
-      print $'skipping ($path)'
-      continue 
+    let path = $path
+    print $'Fetching ($path)...'
+    if ($path | str ends-with 'omw') {
+      fetch-special $game_path $path 'omw' 'ogg'
+    } else if ($path | str ends-with 'wom') {
+      fetch-special $game_path $path 'wom' 'wav'
+    } else {
+      try {
+        get-file $game_path $path | save -f $path
+      } catch {
+        print-failed-to-fetch
+      }
     }
-
-    let full_path = $'($game_path)/Package/($path)' | url encode
-    print $full_path
-    http get $full_path | save -f $path
   }
 }
