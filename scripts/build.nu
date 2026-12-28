@@ -28,6 +28,11 @@ let games: list<Game> = [
     { name: Down, key: s }
   ]]
   [fireblobwinter $basic_movement]
+  [slimeknight [
+    [name key];
+    [Jump x]
+    [Throw s]
+  ]]
 ]
 
 for {$name, $inputs} in $games {
