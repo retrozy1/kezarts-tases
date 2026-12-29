@@ -6295,6 +6295,8 @@ function TAS($$anchor, $$props) {
   };
   const setCode = () => {
     const code = prompt("Enter inputs code");
+    if (!code)
+      return;
     const bytes = Uint8Array.fromBase64(code);
     set(inputs, decodeBytes(bytes), true);
   };

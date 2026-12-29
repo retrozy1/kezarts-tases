@@ -126,7 +126,8 @@
   }
 
   const setCode = () => {
-    const code = prompt("Enter inputs code")!;
+    const code = prompt("Enter inputs code");
+    if (!code) return;
     const bytes = Uint8Array.fromBase64(code);
     inputs = decodeBytes(bytes);
   }
