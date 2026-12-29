@@ -114,7 +114,7 @@
     setTimeout(() => playTas(), 50);
   }
 
-  const getCode = () => {
+  const copyCode = () => {
     const encoded = encodeInputs();
     const result = encoded.toBase64();
     try {
@@ -139,7 +139,7 @@
 
 <div style="position: fixed; background-color: white; border: 2px solid black; padding: 16px; top: 80px; user-select: none;">
   <button onclick={start}>start</button>
-  <button onclick={getCode}>get code</button>
+  <button onclick={copyCode}>copy code</button>
   <button onclick={setCode}>set code</button>
   <table>
     <thead>

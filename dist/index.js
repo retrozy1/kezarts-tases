@@ -6169,7 +6169,7 @@ var root_3 = from_html(`
 
 <div style="position: fixed; background-color: white; border: 2px solid black; padding: 16px; top: 80px; user-select: none;">
   <button>start</button>
-  <button>get code</button>
+  <button>copy code</button>
   <button>set code</button>
   <table>
     <thead>
@@ -6283,7 +6283,7 @@ function TAS($$anchor, $$props) {
     };
     setTimeout(() => playTas(), 50);
   };
-  const getCode = () => {
+  const copyCode = () => {
     const encoded = encodeInputs();
     const result = encoded.toBase64();
     try {
@@ -6377,7 +6377,7 @@ function TAS($$anchor, $$props) {
   next();
   reset(div);
   delegated("click", button, start);
-  delegated("click", button_1, getCode);
+  delegated("click", button_1, copyCode);
   delegated("click", button_2, setCode);
   append($$anchor, fragment);
   pop();
