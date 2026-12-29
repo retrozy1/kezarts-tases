@@ -2990,6 +2990,13 @@ function add_event_listener(target, type, handler, options) {
   }
   target.addEventListener(type, handler, options);
 }
+function remove_event_listener(target, type, handler, options) {
+  if (current_renderer) {
+    current_renderer.removeEventListener(target, type, handler, options);
+    return;
+  }
+  target.removeEventListener(type, handler, options);
+}
 
 // node_modules/svelte/src/internal/client/error-handling.js
 var adjustments = new WeakMap;
@@ -4450,6 +4457,36 @@ var event_symbol = /* @__PURE__ */ Symbol("events");
 var propagation_stopped_at = /* @__PURE__ */ Symbol("propagation stopped at");
 var all_registered_events = new Set;
 var root_event_handles = new Set;
+function create_event(event_name, dom, handler, options = {}) {
+  var is_custom_renderer = current_renderer != null;
+  function target_handler(...args) {
+    if (is_custom_renderer) {
+      return without_reactive_context(() => {
+        return handler?.apply(this, args);
+      });
+    }
+    var event = args[0];
+    if (!options.capture) {
+      handle_event_propagation.call(dom, event);
+    }
+    if (options.capture || event[propagation_stopped_at] !== dom) {
+      return without_reactive_context(() => {
+        return handler?.call(this, event);
+      });
+    }
+  }
+  add_event_listener(dom, event_name, target_handler, options);
+  return target_handler;
+}
+function event(event_name, dom, handler, capture, passive) {
+  var options = { capture, passive };
+  var target_handler = create_event(event_name, dom, handler, options);
+  if (current_renderer == null && (dom === document.body || dom === window || dom === document || dom instanceof HTMLMediaElement)) {
+    teardown(() => {
+      remove_event_listener(dom, event_name, target_handler, options);
+    });
+  }
+}
 function delegated(event_name, element, handler) {
   (element[event_symbol] ??= {})[event_name] = handler;
 }
@@ -6114,6 +6151,7 @@ var root = from_html(`
           <td> </td>
         `, 1);
 var root_1 = from_html(`
+            
             <td>
               <input type="checkbox"/>
             </td>
@@ -6260,6 +6298,9 @@ function TAS($$anchor, $$props) {
     const bytes = Uint8Array.fromBase64(code);
     set(inputs, decodeBytes(bytes), true);
   };
+  let mouseDown = false;
+  window.addEventListener("mousedown", () => mouseDown = true);
+  window.addEventListener("mouseup", () => mouseDown = false);
   next();
   var fragment = root_3();
   var div = sibling(first_child(fragment));
@@ -6298,6 +6339,7 @@ function TAS($$anchor, $$props) {
     reset(td_1);
     var node_2 = sibling(td_1, 2);
     each(node_2, 17, () => get(input), index, ($$anchor, _, i, $$array) => {
+      const toggle = () => get(input)[i] = !get(input)[i];
       next();
       var fragment_3 = root_1();
       var td_2 = sibling(first_child(fragment_3));
@@ -6306,6 +6348,17 @@ function TAS($$anchor, $$props) {
       next();
       reset(td_2);
       next();
+      event("focus", input_1, () => {});
+      delegated("mouseover", input_1, () => {
+        if (!mouseDown)
+          return;
+        toggle();
+      });
+      delegated("mousedown", input_1, toggle);
+      delegated("click", input_1, (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+      });
       bind_checked(input_1, () => get(input)[i], ($$value) => get(input)[i] = $$value);
       append($$anchor, fragment_3);
     });
@@ -6329,7 +6382,7 @@ function TAS($$anchor, $$props) {
 }
 if (undefined) {}
 var TAS_default = TAS;
-delegate(["click"]);
+delegate(["click", "mouseover", "mousedown"]);
 
 // src/index.ts
 var element2 = document.createElement("div");

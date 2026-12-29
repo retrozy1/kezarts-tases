@@ -130,6 +130,10 @@
     const bytes = Uint8Array.fromBase64(code);
     inputs = decodeBytes(bytes);
   }
+
+  let mouseDown = false;
+  window.addEventListener("mousedown", () => mouseDown = true);
+  window.addEventListener("mouseup", () => mouseDown = false);
 </script>
 
 <div style="position: fixed; background-color: white; border: 2px solid black; padding: 16px; top: 80px; user-select: none;">
@@ -153,8 +157,22 @@
             <div>{i + rowOffset}</div>
           </td>
           {#each input as _, i}
+            {const toggle = () => input[i] = !input[i]}
             <td>
-              <input type="checkbox" bind:checked={input[i]}>
+              <input
+                type="checkbox"
+                onfocus={() => {}}
+                onmouseover={() => {
+                  if (!mouseDown) return;
+                  toggle();
+                }}
+                onmousedown={toggle}
+                onclick={(e) => {
+                  e.preventDefault();
+                  e.stopPropagation();
+                }}
+                bind:checked={input[i]}
+              >
             </td>
           {/each}
         </tr>
