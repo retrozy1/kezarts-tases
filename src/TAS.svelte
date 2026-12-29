@@ -2,6 +2,8 @@
   const Engine = (window as any).Engine;
   const Game = (window as any).Game ?? (window as any).gam;
   setTimeout(() => Game.LevelSelection?.unllev?.(), 1000);
+
+  const LENGTH = 15;
   
   interface Input {
     name: string;
@@ -10,7 +12,7 @@
 
   const inputSchema: Input[] = (window as any).inputs;
   const defaultInput = () => Array.from({ length: inputSchema.length }, () => false);
-  let inputs: boolean[][] = $state(Array.from({ length: 10 }, defaultInput));
+  let inputs: boolean[][] = $state(Array.from({ length: LENGTH }, defaultInput));
 
   const encodeInputs = () => {
     const bytes: number[] = [];
@@ -61,7 +63,7 @@
   window.addEventListener("wheel", e => {
     rowOffset += Math.sign(e.deltaY);
     rowOffset = Math.max(0, rowOffset);
-    if (inputs.length - 10 < rowOffset) {
+    if (inputs.length - LENGTH < rowOffset) {
       inputs.push(defaultInput());
     }
   });
@@ -114,8 +116,13 @@
 
   const getCode = () => {
     const encoded = encodeInputs();
-    const result = encoded.toBase64()
-    alert(result);
+    const result = encoded.toBase64();
+    try {
+      navigator.clipboard.writeText(result);
+    } catch {
+      console.log(result);
+      alert("failed to copy code to clipboard. it was logged to the console");
+    }
   }
 
   const setCode = () => {
@@ -125,7 +132,7 @@
   }
 </script>
 
-<div style="position: fixed; background-color: white; border: 2px solid black; padding: 16px; top: 80px;">
+<div style="position: fixed; background-color: white; border: 2px solid black; padding: 16px; top: 80px; user-select: none;">
   <button onclick={start}>start</button>
   <button onclick={getCode}>get code</button>
   <button onclick={setCode}>set code</button>
@@ -139,7 +146,7 @@
       </tr>
     </thead>
     <tbody>
-      {#each { length: 10 } as _, i}
+      {#each { length: LENGTH } as _, i}
         {let input = $derived(inputs[i + rowOffset])}
         <tr>
           <td>

@@ -6129,7 +6129,7 @@ var root_2 = from_html(`
       `, 1);
 var root_3 = from_html(`
 
-<div style="position: fixed; background-color: white; border: 2px solid black; padding: 16px; top: 80px;">
+<div style="position: fixed; background-color: white; border: 2px solid black; padding: 16px; top: 80px; user-select: none;">
   <button>start</button>
   <button>get code</button>
   <button>set code</button>
@@ -6150,9 +6150,10 @@ function TAS($$anchor, $$props) {
   const Engine = window.Engine;
   const Game = window.Game ?? window.gam;
   setTimeout(() => Game.LevelSelection?.unllev?.(), 1000);
+  const LENGTH = 15;
   const inputSchema = window.inputs;
   const defaultInput = () => Array.from({ length: inputSchema.length }, () => false);
-  let inputs = state(proxy(Array.from({ length: 10 }, defaultInput)));
+  let inputs = state(proxy(Array.from({ length: LENGTH }, defaultInput)));
   const encodeInputs = () => {
     const bytes = [];
     let byte = 0;
@@ -6195,7 +6196,7 @@ function TAS($$anchor, $$props) {
   window.addEventListener("wheel", (e) => {
     set(rowOffset, get(rowOffset) + Math.sign(e.deltaY));
     set(rowOffset, Math.max(0, get(rowOffset)), true);
-    if (get(inputs).length - 10 < get(rowOffset)) {
+    if (get(inputs).length - LENGTH < get(rowOffset)) {
       get(inputs).push(defaultInput());
     }
   });
@@ -6247,7 +6248,12 @@ function TAS($$anchor, $$props) {
   const getCode = () => {
     const encoded = encodeInputs();
     const result = encoded.toBase64();
-    alert(result);
+    try {
+      navigator.clipboard.writeText(result);
+    } catch {
+      console.log(result);
+      alert("failed to copy code to clipboard. it was logged to the console");
+    }
   };
   const setCode = () => {
     const code = prompt("Enter inputs code");
@@ -6280,7 +6286,7 @@ function TAS($$anchor, $$props) {
   reset(thead);
   var tbody = sibling(thead, 2);
   var node_1 = sibling(child(tbody));
-  each(node_1, 16, () => ({ length: 10 }), index, ($$anchor, _, i) => {
+  each(node_1, 17, () => ({ length: LENGTH }), index, ($$anchor, _, i) => {
     let input = user_derived(() => get(inputs)[i + get(rowOffset)]);
     next();
     var fragment_2 = root_2();
